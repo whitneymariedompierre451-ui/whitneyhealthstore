@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="心臓健康サポート - CoQ10、オメガ3、マグネシウム配合。血圧サポート、コレステロール管理、血液循環改善。45歳以上の心血管健康を科学的にサポート。"
+    />
+    <meta
+      name="keywords"
+      content="心臓健康, CoQ10, オメガ3, 血圧サポート, コレステロール, 心血管, サプリメント, 45歳以上, 循環改善"
+    />
+    <title>心臓健康サポート - 心血管系の健康維持 | Whitney Health Store</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Offer Modal -->
+    <div id="offerModal" class="offer-modal-overlay">
+      <div class="offer-modal">
+        <button class="offer-modal-close" aria-label="閉じる">✕</button>
+        <div class="offer-modal-content">
+          <div class="offer-modal-header">
+            <span class="offer-modal-badge">心臓健康特別オファー</span>
+            <h2 class="offer-modal-title">今だけ26% OFF - ¥6,280!</h2>
+            <p class="offer-modal-subtitle">心臓健康サポートを特別価格で</p>
+          </div>
+
+          <div class="offer-modal-image">
+            [心臓健康オファーバナー画像]<br>
+            推奨サイズ: 600x250px
+          </div>
+
+          <div class="offer-modal-details">
+            <h3>このオファーに含まれるもの:</h3>
+            <ul>
+              <li>心臓健康サポート（1ヶ月分）26% OFF</li>
+              <li>全国送料無料</li>
+              <li>30日間返金保証</li>
+              <li>定期購入でさらに15% OFF</li>
+              <li>心臓健康ガイド（PDF）プレゼント</li>
+            </ul>
+          </div>
+
+          <div class="offer-modal-timer">
+            <p>このオファーは残り:</p>
+            <div class="offer-modal-countdown">23:59:59</div>
+          </div>
+
+          <div class="offer-modal-cta">
+            <button class="btn btn-primary" onclick="document.getElementById('offerModal').classList.remove('active'); document.body.style.overflow = ''; window.scrollTo({top: 0, behavior: 'smooth'});">今すぐ購入</button>
+            <button class="btn btn-secondary" onclick="document.getElementById('offerModal').classList.remove('active'); document.body.style.overflow = '';">後で見る</button>
+          </div>
+
+          <div class="offer-modal-footer">
+            <p>※期間限定オファー。在庫には限りがございます。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <div class="logo">
+          <h1>
+            <a href="index.html" style="color: inherit; text-decoration: none"
+              >Whitney Health Store</a
+            >
+          </h1>
+          <p class="tagline">あなたの健康、私たちの使命</p>
+        </div>
+        <nav class="main-nav">
+          <a href="index.html">ホーム</a>
+          <a href="index.html#products">製品一覧</a>
+          <a href="index.html#contact">お問い合わせ</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <section class="breadcrumb">
+      <div class="container">
+        <a href="index.html">ホーム</a> /
+        <a href="index.html#products">製品</a> / <span>心臓健康サポート</span>
+      </div>
+    </section>
+
+    <!-- Product Hero -->
+    <section class="product-hero">
+      <div class="container">
+        <div class="product-hero-grid">
+          <div class="product-hero-image">
+            <div class="image-placeholder large">
+              [製品画像: 心臓健康サポートのパッケージ - 正面]
+            </div>
+          </div>
+          <div class="product-hero-content">
+            <h1 class="product-title">心臓健康サポート</h1>
+            <p class="product-subtitle">心血管系の健康を科学的にサポート</p>
+
+            <div class="product-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-text">(185件のレビュー)</span>
+            </div>
+
+            <div class="product-price">
+              <span class="price-current">¥6,280</span>
+              <span class="price-original">¥8,500</span>
+              <span class="price-discount">26% OFF</span>
+            </div>
+
+            <div class="product-highlights">
+              <h3>主な特徴:</h3>
+              <ul>
+                <li>CoQ10 200mg - 心臓エネルギー生産をサポート</li>
+                <li>オメガ3 EPA/DHA 1000mg - 心血管健康の基盤</li>
+                <li>マグネシウム 400mg - 正常な血圧維持</li>
+                <li>ビタミンK2 - カルシウムを適切な場所へ</li>
+                <li>臨床研究に基づく最適配合</li>
+              </ul>
+            </div>
+
+            <div class="product-cta-box">
+              <button class="btn btn-primary btn-large">今すぐ購入</button>
+              <button class="btn btn-secondary">カートに追加</button>
+            </div>
+
+            <div class="product-guarantee">
+              <p>✓ 30日間返金保証</p>
+              <p>✓ 全国送料無料</p>
+              <p>✓ 定期購入で20% OFF</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Description -->
+    <section class="section section-light">
+      <div class="container">
+        <h2 class="section-title">なぜ45歳から心臓健康が重要なのか</h2>
+
+        <div class="content-grid">
+          <div class="content-block">
+            <h3>年齢とともに変化する心血管系</h3>
+            <p>
+              45歳を過ぎると、心臓と血管は様々な変化を経験します。血管の弾力性が低下し、動脈硬化のリスクが高まります。心筋細胞内のCoQ10レベルは年齢とともに自然に減少し、心臓のエネルギー生産効率が低下します。
+            </p>
+            <p>
+              また、血圧やコレステロール値の変動が起こりやすくなり、心血管疾患のリスクが増加します。適切な栄養サポートにより、これらの変化に対処し、健康な心臓機能を維持することが可能です。
+            </p>
+          </div>
+          <div class="content-block">
+            <div class="image-placeholder">
+              [インフォグラフィック: 健康な心臓と血管のシステム]
+            </div>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <h4>血圧の健康維持</h4>
+            <p>
+              マグネシウムとオメガ3が血管を拡張し、正常な血圧レベルの維持をサポート。血流を最適化します。
+            </p>
+          </div>
+          <div class="stat-card">
+            <h4>コレステロール管理</h4>
+            <p>
+              オメガ3とナイアシンがLDL（悪玉）コレステロールを低下させ、HDL（善玉）コレステロールを向上させます。
+            </p>
+          </div>
+          <div class="stat-card">
+            <h4>血液循環の改善</h4>
+            <p>
+              L-カルニチンとCoQ10が心筋のエネルギー生産を強化し、効率的な血液循環をサポートします。
+            </p>
+          </div>
+          <div class="stat-card">
+            <h4>心筋の強化</h4>
+            <p>
+              タウリンとホーソンベリーが心臓の収縮力を高め、心筋の健康を長期的に維持します。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ingredients Section -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">臨床的に証明された心臓健康成分</h2>
+
+        <div class="ingredients-grid">
+          <div class="ingredient-card">
+            <h3>コエンザイムQ10（CoQ10）</h3>
+            <p class="ingredient-amount">200mg（ユビキノール形態）</p>
+            <p class="ingredient-benefit">
+              <strong>効果:</strong>
+              心筋細胞のミトコンドリアでエネルギー生産を促進。心臓の収縮力を向上させ、心不全症状を軽減します。
+            </p>
+            <p class="ingredient-research">
+              スタチン薬服用者はCoQ10レベルが低下するため、補給が特に重要です。200mgは臨床的に有効な用量として確立されています。
+            </p>
+          </div>
+
+          <div class="ingredient-card">
+            <h3>オメガ3脂肪酸（EPA/DHA）</h3>
+            <p class="ingredient-amount">
+              EPA: 600mg / DHA: 400mg（合計1000mg）
+            </p>
+            <p class="ingredient-benefit">
+              <strong>効果:</strong>
+              中性脂肪を低下させ、血小板凝集を抑制。不整脈のリスクを軽減し、心臓発作後の回復をサポートします。
+            </p>
+            <p class="ingredient-research">
+              アメリカ心臓協会は、心臓健康のために週2回の魚食またはオメガ3サプリメントの摂取を推奨しています。
+            </p>
+          </div>
+
+          <div class="ingredient-card">
+            <h3>マグネシウム（クエン酸塩）</h3>
+            <p class="ingredient-amount">400mg</p>
+            <p class="ingredient-benefit">
+              <strong>効果:</strong>
+              血管を弛緩させ、血圧を正常範囲に保ちます。心臓のリズムを調整し、不整脈を予防します。
+            </p>
+            <p class="ingredient-research">
+              日本人の多くがマグネシウム不足とされており、高血圧や心血管疾患のリスク因子となっています。
+            </p>
+          </div>
+
+          <div class="ingredient-card">
+            <h3>ホーソンベリー抽出物</h3>
+            <p class="ingredient-amount">300mg（標準化1.8%ビテキシン）</p>
+            <p class="ingredient-benefit">
+              <strong>効果:</strong>
+              冠動脈血流を増加させ、心筋への酸素供給を改善。心臓の収縮力を自然に強化します。
+            </p>
+            <p class="ingredient-research">
+              ヨーロッパでは何世紀にもわたり心臓健康に使用されてきた伝統的ハーブで、複数の臨床試験で効果が実証されています。
+            </p>
+          </div>
+
+          <div class="ingredient-card">
+            <h3>L-カルニチン</h3>
+            <p class="ingredient-amount">500mg</p>
+            <p class="ingredient-benefit">
+              <strong>効果:</strong>
+              脂肪酸を心筋細胞のミトコンドリアに輸送し、エネルギー生産を最適化。心臓の持久力を向上させます。
+            </p>
+            <p class="ingredient-research">
+              心不全患者における研究で、L-カルニチンの補給が運動耐容能と生活の質を改善することが示されています。
+            </p>
+          </div>
+
+          <div class="ingredient-card">
+            <h3>ビタミンK2（MK-7）</h3>
+            <p class="ingredient-amount">90μg</p>
+            <p class="ingredient-benefit">
+              <strong>効果:</strong>
+              カルシウムを骨に導き、動脈からは除去します。動脈石灰化を防ぎ、血管の柔軟性を維持します。
+            </p>
+            <p class="ingredient-research">
+              ロッテルダム研究により、ビタミンK2の摂取が心血管疾患リスクを57%低減することが明らかになりました。
+            </p>
+          </div>
+
+          <div class="ingredient-card">
+            <h3>タウリン</h3>
+            <p class="ingredient-amount">1000mg</p>
+            <p class="ingredient-benefit">
+              <strong>効果:</strong>
+              心筋細胞のカルシウムバランスを調整し、心臓の収縮を正常化。血圧を下げる効果もあります。
+            </p>
+            <p class="ingredient-research">
+              日本の研究で、タウリンが高血圧患者の血圧を有意に低下させることが確認されています。
+            </p>
+          </div>
+
+          <div class="ingredient-card">
+            <h3>ナイアシン（ビタミンB3）</h3>
+            <p class="ingredient-amount">100mg（フラッシュフリー形態）</p>
+            <p class="ingredient-benefit">
+              <strong>効果:</strong>
+              HDL（善玉）コレステロールを増加させ、中性脂肪とLDL（悪玉）コレステロールを低下させます。
+            </p>
+            <p class="ingredient-research">
+              心血管疾患の予防において、ナイアシンは脂質プロファイルを包括的に改善する数少ない栄養素の一つです。
+            </p>
+          </div>
+
+          <div class="ingredient-card">
+            <h3>葉酸・B6・B12コンプレックス</h3>
+            <p class="ingredient-amount">葉酸400μg / B6: 25mg / B12: 100μg</p>
+            <p class="ingredient-benefit">
+              <strong>効果:</strong>
+              ホモシステイン（心血管疾患のリスク因子）を正常レベルに維持し、血管の健康を保護します。
+            </p>
+            <p class="ingredient-research">
+              高ホモシステイン血症は心臓発作と脳卒中のリスクを高めますが、これらのビタミンB群が効果的に低減します。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="section section-light">
+      <div class="container">
+        <h2 class="section-title">期待できる心臓健康効果</h2>
+
+        <div class="benefits-timeline">
+          <div class="timeline-item">
+            <div class="timeline-badge">1-2週間</div>
+            <div class="timeline-content">
+              <h3>エネルギーレベルの向上</h3>
+              <p>
+                CoQ10とL-カルニチンが心筋のエネルギー生産を最適化し、疲労感が軽減されます。日常活動がより楽に感じられ、息切れが減少し始めます。
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-badge">3-4週間</div>
+            <div class="timeline-content">
+              <h3>血圧の安定化</h3>
+              <p>
+                マグネシウムとオメガ3の効果により、血圧が正常範囲に近づき始めます。血管の柔軟性が向上し、血液循環が改善されます。
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-badge">6-8週間</div>
+            <div class="timeline-content">
+              <h3>コレステロール値の改善</h3>
+              <p>
+                オメガ3とナイアシンの継続摂取により、脂質プロファイルが改善されます。LDLコレステロールが低下し、HDLコレステロールが上昇する傾向が見られます。
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-badge">3ヶ月以上</div>
+            <div class="timeline-content">
+              <h3>長期的な心血管保護</h3>
+              <p>
+                継続的な栄養サポートにより、動脈硬化の進行が緩やかになり、心臓機能が最適化されます。運動耐容能が向上し、全体的な心血管健康が維持されます。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How to Use Section -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">使用方法と推奨事項</h2>
+
+        <div class="usage-grid">
+          <div class="usage-card">
+            <h3>📅 推奨摂取量</h3>
+            <p>
+              1日2カプセルを目安に、朝食後と夕食後に1カプセルずつ分けて摂取することをお勧めします。脂溶性成分の吸収を最大化するため、食後の摂取が最適です。
+            </p>
+          </div>
+
+          <div class="usage-card">
+            <h3>⏰ 最適なタイミング</h3>
+            <p>
+              朝食後と夕食後の摂取が理想的です。一日を通して心臓を継続的にサポートし、血中濃度を安定させます。
+            </p>
+          </div>
+
+          <div class="usage-card">
+            <h3>💧 水分補給</h3>
+            <p>
+              各カプセルをコップ1杯の水と一緒に服用してください。オメガ3の吸収を高めるため、脂質を含む食事と一緒に摂取しましょう。
+            </p>
+          </div>
+
+          <div class="usage-card">
+            <h3>🏃 運動との併用</h3>
+            <p>
+              ウォーキング、水泳などの有酸素運動と併用することで、心臓健康効果がさらに高まります。週150分の中強度運動を目標にしましょう。
+            </p>
+          </div>
+
+          <div class="usage-card">
+            <h3>📊 定期的なモニタリング</h3>
+            <p>
+              血圧とコレステロール値を定期的に測定し、効果を確認しましょう。医師と相談しながら健康管理を進めることをお勧めします。
+            </p>
+          </div>
+
+          <div class="usage-card">
+            <h3>🍽️ 食事との相乗効果</h3>
+            <p>
+              地中海式食事（野菜、果物、全粒穀物、魚中心）と組み合わせることで、最大の心臓健康効果が得られます。
+            </p>
+          </div>
+        </div>
+
+        <div class="info-box" style="margin-top: 2rem">
+          <h3>⚠️ ご使用上の注意</h3>
+          <ul style="list-style: none; padding-left: 0">
+            <li>
+              •
+              抗凝固剤（ワーファリン、アスピリンなど）を服用中の方は、医師にご相談ください。オメガ3が血液凝固に影響する可能性があります。
+            </li>
+            <li>
+              •
+              ビタミンK2は抗凝固剤の効果に影響する可能性があるため、必ず医師にご相談ください。
+            </li>
+            <li>
+              •
+              血圧降下薬を服用中の方は、血圧の過度な低下に注意し、定期的にモニタリングしてください。
+            </li>
+            <li>
+              •
+              心臓疾患の診断を受けている方は、医師の指導のもとで使用してください。
+            </li>
+            <li>• 妊娠中・授乳中の方は使用前に医師にご相談ください。</li>
+            <li>• 推奨摂取量を守り、過剰摂取は避けてください。</li>
+            <li>• 涼しく乾燥した場所で保管し、直射日光を避けてください。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="section section-light">
+      <div class="container">
+        <h2 class="section-title">お客様の声</h2>
+
+        <div class="reviews-grid">
+          <div class="review-card">
+            <div class="review-header">
+              <div class="image-placeholder small">
+                <img src="images/man.png" width="100%" />
+              </div>
+              <div>
+                <h4>佐藤 健一様</h4>
+                <p class="review-age">58歳・東京都</p>
+                <div class="review-stars">★★★★★</div>
+              </div>
+            </div>
+            <p class="review-text">
+              「健康診断で血圧が高めと指摘され、このサプリを始めました。3ヶ月後の検査で正常範囲に戻り、医師も驚いていました。食事改善と運動も併せて行いましたが、大きなサポートになっています。」
+            </p>
+            <p class="review-date">2025年1月10日</p>
+          </div>
+
+          <div class="review-card">
+            <div class="review-header">
+              <div class="image-placeholder small">
+                <img src="images/man.png" width="100%" />
+              </div>
+              <div>
+                <h4>山田 真理子様</h4>
+                <p class="review-age">54歳・神奈川県</p>
+                <div class="review-stars">★★★★★</div>
+              </div>
+            </div>
+            <p class="review-text">
+              「家族に心臓病の既往があり、予防のために購入しました。飲み始めてから息切れが減り、階段を上るのが楽になりました。定期検査のコレステロール値も改善傾向です。」
+            </p>
+            <p class="review-date">2025年1月7日</p>
+          </div>
+
+          <div class="review-card">
+            <div class="review-header">
+              <div class="image-placeholder small">
+                <img src="images/man.png" width="100%" />
+              </div>
+              <div>
+                <h4>鈴木 誠様</h4>
+                <p class="review-age">62歳・大阪府</p>
+                <div class="review-stars">★★★★★</div>
+              </div>
+            </div>
+            <p class="review-text">
+              「スタチンを服用しているため、CoQ10を補給したくて購入しました。疲労感が明らかに減少し、日々のエネルギーレベルが向上しました。心臓に良い成分が多く含まれているので安心です。」
+            </p>
+            <p class="review-date">2025年1月4日</p>
+          </div>
+
+          <div class="review-card">
+            <div class="review-header">
+              <div class="image-placeholder small">
+                <img src="images/man.png" width="100%" />
+              </div>
+              <div>
+                <h4>田中 美智子様</h4>
+                <p class="review-age">50歳・千葉県</p>
+                <div class="review-stars">★★★★☆</div>
+              </div>
+            </div>
+            <p class="review-text">
+              「更年期に入り、動悸が気になるようになりました。このサプリを飲み始めてから、心臓の調子が安定してきた気がします。まだ2ヶ月目ですが、継続する価値を感じています。」
+            </p>
+            <p class="review-date">2025年1月1日</p>
+          </div>
+
+          <div class="review-card">
+            <div class="review-header">
+              <div class="image-placeholder small">
+                <img src="images/man.png" width="100%" />
+              </div>
+              <div>
+                <h4>高橋 光男様</h4>
+                <p class="review-age">65歳・福岡県</p>
+                <div class="review-stars">★★★★★</div>
+              </div>
+            </div>
+            <p class="review-text">
+              「軽度の心不全と診断され、医師の許可を得て併用しています。運動耐容能が向上し、孫と遊ぶのも楽になりました。定期検査の数値も安定しています。」
+            </p>
+            <p class="review-date">2024年12月28日</p>
+          </div>
+
+          <div class="review-card">
+            <div class="review-header">
+              <div class="image-placeholder small">
+                <img src="images/man.png" width="100%" />
+              </div>
+              <div>
+                <h4>中村 恵子様</h4>
+                <p class="review-age">47歳・埼玉県</p>
+                <div class="review-stars">★★★★★</div>
+              </div>
+            </div>
+            <p class="review-text">
+              「予防医学の観点から始めました。成分が充実していて、心臓だけでなく全身の健康に良い影響がありそうです。疲れにくくなり、血圧も安定しています。」
+            </p>
+            <p class="review-date">2024年12月25日</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">よくある質問</h2>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3 class="faq-question">
+              心臓病の診断を受けていますが、使用できますか?
+            </h3>
+            <p class="faq-answer">
+              医師の指導のもとで使用してください。このサプリメントは医薬品の代替ではなく、補助的な栄養サポートとして設計されています。処方薬を服用中の方は、特に抗凝固剤や血圧降下薬との相互作用に注意が必要です。必ず主治医にご相談ください。
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-question">どのくらいで効果を実感できますか?</h3>
+            <p class="faq-answer">
+              個人差がありますが、エネルギーレベルの向上は1〜2週間で実感される方が多いです。血圧の安定化は3〜4週間、コレステロール値の改善は6〜8週間程度かかります。最大効果を得るには3ヶ月以上の継続使用をお勧めします。
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-question">
+              スタチン薬を服用していますが、併用できますか?
+            </h3>
+            <p class="faq-answer">
+              はい、むしろ推奨されます。スタチン薬は体内のCoQ10レベルを低下させるため、CoQ10の補給が特に重要です。ただし、医師または薬剤師に相談し、併用について確認することをお勧めします。
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-question">
+              ワーファリンを服用していますが、大丈夫ですか?
+            </h3>
+            <p class="faq-answer">
+              ビタミンK2とオメガ3はワーファリンの効果に影響する可能性があります。必ず医師に相談し、INR値を定期的にモニタリングする必要があります。医師の許可なく使用しないでください。
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-question">予防的に使用できますか?</h3>
+            <p class="faq-answer">
+              はい。家族歴がある方や、高血圧・高コレステロールの傾向がある方は、予防的に使用することで心血管疾患のリスクを低減できる可能性があります。健康的な食事と運動習慣と組み合わせることで、最大の予防効果が期待できます。
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-question">副作用はありますか?</h3>
+            <p class="faq-answer">
+              一般的には副作用は少ないですが、稀に軽度の胃の不快感、魚臭い口臭（オメガ3）、軟便などが報告されています。食事と一緒に摂取し、冷凍保存することで軽減できます。重篤な副作用がある場合は使用を中止し、医師にご相談ください。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Clinical Evidence Section -->
+    <section class="section section-light">
+      <div class="container">
+        <h2 class="section-title">科学的根拠と臨床研究</h2>
+
+        <div class="evidence-grid">
+          <div class="evidence-card">
+            <h3>CoQ10と心不全</h3>
+            <p>
+              <strong>研究:</strong>
+              Q-SYMBIO試験（多国籍ランダム化二重盲検試験）
+            </p>
+            <p>
+              <strong>結果:</strong>
+              慢性心不全患者において、CoQ10の補給が心血管死亡率を43%減少させ、全死因死亡率を42%低下させることが示されました。
+            </p>
+            <p class="evidence-source">出典: JACC: Heart Failure, 2014</p>
+          </div>
+
+          <div class="evidence-card">
+            <h3>オメガ3と心血管疾患</h3>
+            <p>
+              <strong>研究:</strong> GISSI-Prevenzione試験（11,000人以上を対象）
+            </p>
+            <p>
+              <strong>結果:</strong>
+              オメガ3脂肪酸の摂取が、心筋梗塞後の患者において総死亡率を20%、心血管死亡率を30%、突然死を45%減少させました。
+            </p>
+            <p class="evidence-source">出典: Circulation, 2002</p>
+          </div>
+
+          <div class="evidence-card">
+            <h3>マグネシウムと血圧</h3>
+            <p>
+              <strong>研究:</strong> 34件のランダム化比較試験のメタアナリシス
+            </p>
+            <p>
+              <strong>結果:</strong>
+              マグネシウム補給（平均368mg/日）が収縮期血圧を2.0mmHg、拡張期血圧を1.78mmHg有意に低下させることが確認されました。
+            </p>
+            <p class="evidence-source">
+              出典: American Journal of Clinical Nutrition, 2012
+            </p>
+          </div>
+
+          <div class="evidence-card">
+            <h3>ビタミンK2と動脈硬化</h3>
+            <p>
+              <strong>研究:</strong>
+              ロッテルダム研究（4,807人を対象とした10年間の追跡調査）
+            </p>
+            <p>
+              <strong>結果:</strong>
+              ビタミンK2の高摂取群は、冠動脈石灰化のリスクが52%低く、心血管疾患による死亡リスクが57%低いことが示されました。
+            </p>
+            <p class="evidence-source">出典: Journal of Nutrition, 2004</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Related Products -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">一緒におすすめの製品</h2>
+
+        <div class="related-products-grid">
+          <div class="product-card">
+            <div class="image-placeholder">[製品画像: マルチビタミン]</div>
+            <h3>総合マルチビタミン</h3>
+            <p>
+              全身の健康をサポートし、心臓の基礎的な栄養ニーズを満たします。
+            </p>
+            <p class="product-card-price">¥4,980</p>
+            <a href="multivitamins.html" class="btn btn-secondary"
+              >詳細を見る</a
+            >
+          </div>
+
+          <div class="product-card">
+            <div class="image-placeholder">[製品画像: 肝臓健康サポート]</div>
+            <h3>肝臓健康サポート</h3>
+            <p>肝臓の解毒機能を強化し、代謝を最適化します。</p>
+            <p class="product-card-price">¥5,980</p>
+            <a href="liver-health.html" class="btn btn-secondary">詳細を見る</a>
+          </div>
+
+          <div class="product-card">
+            <div class="image-placeholder">[製品画像: 関節ケアオイル]</div>
+            <h3>関節ケアオイル</h3>
+            <p>関節の健康を維持し、活動的なライフスタイルをサポート。</p>
+            <p class="product-card-price">¥5,480</p>
+            <a href="joint-care.html" class="btn btn-secondary">詳細を見る</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section">
+      <div class="container">
+        <h2>健康な心臓で、より長く、より良い人生を</h2>
+        <p>30日間返金保証付き。リスクなくお試しいただけます。</p>
+        <button
+          class="btn btn-large"
+          style="background-color: white; color: var(--primary-color)"
+        >
+          今すぐ購入
+        </button>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-section">
+            <h3>Whitney Health Store</h3>
+            <p>45歳からの健康をサポートする信頼できるパートナー</p>
+          </div>
+          <div class="footer-section">
+            <h4>製品</h4>
+            <ul>
+              <li><a href="multivitamins.html">マルチビタミン</a></li>
+              <li><a href="joint-care.html">関節ケア</a></li>
+              <li><a href="heart-health.html">心臓健康</a></li>
+              <li><a href="liver-health.html">肝臓健康</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>情報</h4>
+            <ul>
+              <li><a href="index.html#about">私たちについて</a></li>
+              <li><a href="index.html#contact">お問い合わせ</a></li>
+              <li><a href="privacy-policy.html">プライバシーポリシー</a></li>
+              <li><a href="terms.html">利用規約</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>フォローする</h4>
+            <div class="social-links">
+              <a href="#">Facebook</a>
+              <a href="#">Instagram</a>
+              <a href="#">Twitter</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="disclaimer">
+            <p>
+              <strong>免責事項:</strong>
+              これらの記述は医薬品医療機器等法により評価されていません。この製品は、疾病の診断、治療、治癒、予防を目的としたものではありません。サプリメントは、バランスの取れた食事と健康的なライフスタイルの補助として使用されるべきです。
+            </p>
+            <p>
+              特定の健康状態がある場合、妊娠中・授乳中の方、または処方薬を服用している方は、サプリメントを使用する前に医療専門家にご相談ください。心臓疾患の診断を受けている方、抗凝固剤や血圧降下薬を服用中の方は、必ず医師の指導のもとで使用してください。
+            </p>
+          </div>
+          <p class="copyright">
+            &copy; 2025 Whitney Health Store. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

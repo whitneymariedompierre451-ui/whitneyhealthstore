@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Whitney Health Store - 45歳以上の健康をサポートする高品質サプリメント。マルチビタミン、関節ケア、心臓・肝臓の健康製品を提供。"
+    />
+    <meta
+      name="keywords"
+      content="サプリメント, 健康, マルチビタミン, 関節痛, 心臓の健康, 肝臓の健康, 45歳以上, アンチエイジング"
+    />
+    <title>
+      Whitney Health Store - 45歳からの健康サポート | 高品質サプリメント
+    </title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="images/training.png" type="image/png" />
+  </head>
+  <body>
+    <!-- Offer Modal -->
+    <div id="offerModal" class="offer-modal-overlay">
+      <div class="offer-modal">
+        <button class="offer-modal-close" aria-label="閉じる">✕</button>
+        <div class="offer-modal-content">
+          <div class="offer-modal-header">
+            <span class="offer-modal-badge">期間限定特別オファー</span>
+            <h2 class="offer-modal-title">今だけ最大30% OFF!</h2>
+            <p class="offer-modal-subtitle">
+              初回購入者限定の特別価格でお試しいただけます
+            </p>
+          </div>
+
+          <div class="offer-modal-image">
+            <img
+              src="images/banner_img.webp"
+              width="500px"
+              alt="特別オファー画像"
+            />
+          </div>
+
+          <div class="offer-modal-timer">
+            <p>このオファーは残り:</p>
+            <div class="offer-modal-countdown">23:59:59</div>
+          </div>
+
+          <div class="offer-modal-cta">
+            <a
+              href="#products"
+              class="btn btn-primary"
+              onclick="document.getElementById('offerModal').classList.remove('active'); document.body.style.overflow = '';"
+              >今すぐ購入</a
+            >
+            <button
+              class="btn btn-secondary"
+              onclick="document.getElementById('offerModal').classList.remove('active'); document.body.style.overflow = '';"
+            >
+              後で見る
+            </button>
+          </div>
+
+          <div class="offer-modal-footer">
+            <p>
+              ※このオファーは初回購入者のみ有効です。詳細は利用規約をご確認ください。
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <div class="logo">
+          <h1>Whitney Health Store</h1>
+          <p class="tagline">あなたの健康、私たちの使命</p>
+        </div>
+        <nav class="main-nav">
+          <a href="#about">私たちについて</a>
+          <a href="#why-supplements">なぜサプリメント?</a>
+          <a href="#products">製品</a>
+          <a href="#contact">お問い合わせ</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <h2 class="hero-title">
+            45歳からの人生を<br />もっと健康に、もっと輝かしく
+          </h2>
+          <p class="hero-subtitle">
+            年齢を重ねるごとに変化する体のニーズに応える、<br />信頼できる高品質サプリメントで毎日をサポート
+          </p>
+          <img src="images/img1.jpg" />
+          <div class="cta-buttons">
+            <a href="#products" class="btn btn-primary">製品を見る</a>
+            <a href="#why-supplements" class="btn btn-secondary">詳しく知る</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Health Matters Section -->
+    <section id="about" class="section section-light">
+      <div class="container">
+        <h2 class="section-title">なぜ45歳からの健康管理が重要なのか</h2>
+        <div class="content-grid">
+          <div class="content-block">
+            <h3>体の変化を理解する</h3>
+            <p>
+              45歳を過ぎると、私たちの体は様々な変化を経験します。代謝が低下し、骨密度が減少し、関節の柔軟性が低下します。心臓や肝臓などの重要な臓器も、長年の活動により負担が蓄積されています。
+            </p>
+            <p>
+              これらの変化は自然なプロセスですが、適切なケアとサポートにより、活力に満ちた健康的な生活を維持することができます。
+            </p>
+          </div>
+          <div class="content-block">
+            <img
+              src="images/img2.jpg"
+              width="100%"
+              alt="健康的なライフスタイル"
+            />
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <h4>栄養吸収の低下</h4>
+            <p>
+              年齢とともに消化器系の効率が低下し、食事だけでは必要な栄養素を十分に吸収できなくなります。
+            </p>
+          </div>
+          <div class="stat-card">
+            <h4>免疫力の変化</h4>
+            <p>
+              免疫システムは加齢により変化し、病気への抵抗力をサポートする追加の栄養が必要になります。
+            </p>
+          </div>
+          <div class="stat-card">
+            <h4>エネルギーレベル</h4>
+            <p>
+              細胞のエネルギー生産能力が低下し、日常生活に必要な活力を維持するためのサポートが重要です。
+            </p>
+          </div>
+          <div class="stat-card">
+            <h4>骨と関節の健康</h4>
+            <p>
+              骨密度の低下と関節の摩耗は、適切な栄養サポートにより予防または緩和できます。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Supplements Section -->
+    <section id="why-supplements" class="section">
+      <div class="container">
+        <h2 class="section-title">
+          サプリメントがあなたの健康をどのようにサポートするか
+        </h2>
+        <div class="content-grid">
+          <div class="benefit-card">
+            <h3>栄養ギャップを埋める</h3>
+            <p>
+              現代の食生活では、すべての必要な栄養素を十分に摂取することは困難です。高品質なサプリメントは、食事だけでは不足しがちなビタミン、ミネラル、その他の重要な栄養素を効果的に補給します。
+            </p>
+          </div>
+          <div class="benefit-card">
+            <h3>特定の健康ニーズに対応</h3>
+            <p>
+              関節の不快感、心臓の健康、肝機能のサポートなど、個々の健康課題に特化した栄養素を集中的に提供できます。これにより、あなたの体が最も必要とする部分を効果的にサポートします。
+            </p>
+          </div>
+          <div class="benefit-card">
+            <h3>予防的健康管理</h3>
+            <p>
+              適切なサプリメントの使用は、将来の健康問題を予防する積極的なアプローチです。定期的な栄養サポートにより、長期的な健康と活力を維持できます。
+            </p>
+          </div>
+          <div class="benefit-card">
+            <h3>生活の質の向上</h3>
+            <p>
+              適切な栄養サポートにより、エネルギーレベルが向上し、日常活動がより快適になります。趣味、家族との時間、そして人生を存分に楽しむための体力を維持できます。
+            </p>
+          </div>
+        </div>
+
+        <div class="info-box">
+          <h3>科学に基づいたアプローチ</h3>
+          <p>
+            Whitney Health
+            Storeでは、最新の栄養科学研究に基づいた製品のみを厳選しています。各サプリメントは、効果と安全性が研究により裏付けられた成分を使用しており、あなたの健康目標達成をサポートします。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="section section-light">
+      <div class="container">
+        <h2 class="section-title">私たちの製品ラインナップ</h2>
+        <p class="section-intro">
+          あなたの健康ニーズに合わせて厳選された高品質サプリメント
+        </p>
+
+        <!-- Multi-Vitamins Section -->
+        <div class="product-section">
+          <div class="product-header">
+            <h3>総合マルチビタミン</h3>
+            <span class="product-tag">毎日の基礎栄養</span>
+          </div>
+          <div class="product-content-grid">
+            <div class="product-text">
+              <h4>すべての栄養素を一つに</h4>
+              <p class="product-description">
+                マルチビタミンは、毎日の健康維持の基礎です。45歳以上の方に必要な全ての必須ビタミンとミネラルをバランスよく配合し、体の様々な機能をサポートします。
+              </p>
+
+              <h5>主な利点:</h5>
+              <ul class="benefit-list">
+                <li>
+                  <strong>免疫システムの強化:</strong>
+                  ビタミンC、D、亜鉛が免疫機能を最適化
+                </li>
+                <li>
+                  <strong>エネルギー代謝のサポート:</strong>
+                  ビタミンB群が疲労を軽減し、活力を向上
+                </li>
+                <li>
+                  <strong>骨の健康維持:</strong>
+                  カルシウム、ビタミンD、Kが骨密度をサポート
+                </li>
+                <li>
+                  <strong>抗酸化保護:</strong>
+                  ビタミンE、セレンが細胞を酸化ストレスから守る
+                </li>
+                <li>
+                  <strong>認知機能のサポート:</strong>
+                  ビタミンB12、葉酸が脳の健康を維持
+                </li>
+              </ul>
+
+              <h5>こんな方におすすめ:</h5>
+              <ul class="recommend-list">
+                <li>バランスの取れた食事が難しい方</li>
+                <li>日常的に疲れやすいと感じる方</li>
+                <li>免疫力を高めたい方</li>
+                <li>総合的な健康維持を目指す方</li>
+              </ul>
+
+              <div class="product-cta">
+                <a href="multivitamins.html" class="btn btn-product"
+                  >詳細を見る</a
+                >
+              </div>
+            </div>
+            <div class="product-image">
+              <img src="images/img3.jpg" width="100%" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Knee Pain Relief Section -->
+        <div class="product-section">
+          <div class="product-header">
+            <h3>関節ケア オイル</h3>
+            <span class="product-tag">膝の痛み緩和</span>
+          </div>
+          <div class="product-content-grid reverse">
+            <div class="product-image">
+              <img src="images/img4.jpg" width="100%" />
+            </div>
+            <div class="product-text">
+              <h4>動きやすさと快適さを取り戻す</h4>
+              <p class="product-description">
+                年齢とともに増加する関節の不快感や痛みに対応する特別に配合されたオイルです。天然成分が関節と軟骨の健康をサポートし、日常の動作をより快適にします。
+              </p>
+
+              <h5>主な利点:</h5>
+              <ul class="benefit-list">
+                <li>
+                  <strong>痛みの緩和:</strong>
+                  自然な抗炎症成分が関節の不快感を和らげる
+                </li>
+                <li>
+                  <strong>柔軟性の向上:</strong>
+                  関節の可動域を改善し、動きをスムーズに
+                </li>
+                <li>
+                  <strong>軟骨の保護:</strong>
+                  グルコサミン、コンドロイチンが軟骨の健康を維持
+                </li>
+                <li>
+                  <strong>炎症の軽減:</strong> オメガ3脂肪酸が慢性的な炎症を抑制
+                </li>
+                <li>
+                  <strong>長期的なサポート:</strong>
+                  継続使用で関節の健康を長期的に維持
+                </li>
+              </ul>
+
+              <h5>こんな方におすすめ:</h5>
+              <ul class="recommend-list">
+                <li>階段の上り下りが辛い方</li>
+                <li>膝や関節に痛みや違和感がある方</li>
+                <li>活動的な生活を維持したい方</li>
+                <li>関節の柔軟性を改善したい方</li>
+              </ul>
+
+              <div class="product-cta">
+                <a href="joint-care.html" class="btn btn-product">詳細を見る</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Heart Health Section -->
+        <div class="product-section">
+          <div class="product-header">
+            <h3>心臓健康サポート</h3>
+            <span class="product-tag">循環器系の健康</span>
+          </div>
+          <div class="product-content-grid">
+            <div class="product-text">
+              <h4>心臓の健康を守る</h4>
+              <p class="product-description">
+                心臓は体の最も重要な臓器の一つです。このサプリメントは、心血管系の健康をサポートし、健康な血圧と血流を維持するために科学的に配合されています。
+              </p>
+
+              <h5>主な利点:</h5>
+              <ul class="benefit-list">
+                <li>
+                  <strong>血圧の正常化:</strong>
+                  健康的な血圧レベルの維持をサポート
+                </li>
+                <li>
+                  <strong>コレステロール管理:</strong>
+                  健康的なコレステロールバランスを促進
+                </li>
+                <li><strong>血流の改善:</strong> 循環器系の効率を最適化</li>
+                <li>
+                  <strong>心筋の強化:</strong>
+                  CoQ10が心臓のエネルギー生産をサポート
+                </li>
+                <li>
+                  <strong>抗酸化保護:</strong> 心血管組織を酸化ダメージから保護
+                </li>
+              </ul>
+
+              <h5>こんな方におすすめ:</h5>
+              <ul class="recommend-list">
+                <li>心臓の健康を予防的に管理したい方</li>
+                <li>家族に心血管疾患の歴史がある方</li>
+                <li>血圧やコレステロールが気になる方</li>
+                <li>心臓に優しいライフスタイルを目指す方</li>
+              </ul>
+
+              <div class="product-cta">
+                <a href="heart-health.html" class="btn btn-product"
+                  >詳細を見る</a
+                >
+              </div>
+            </div>
+            <div class="product-image">
+              <img src="images/img5.jpg" width="100%" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Liver Health Section -->
+        <div class="product-section">
+          <div class="product-header">
+            <h3>肝臓健康サポート</h3>
+            <span class="product-tag">デトックスと肝機能</span>
+          </div>
+          <div class="product-content-grid reverse">
+            <div class="product-image">
+              <img src="images/img6.jpg" width="100%" />
+            </div>
+            <div class="product-text">
+              <h4>体の解毒システムをサポート</h4>
+              <p class="product-description">
+                肝臓は体内の解毒を担う重要な臓器です。長年の蓄積された負担をケアし、肝臓の自然な解毒能力と再生能力をサポートする特別配合のサプリメントです。
+              </p>
+
+              <h5>主な利点:</h5>
+              <ul class="benefit-list">
+                <li>
+                  <strong>解毒機能の強化:</strong>
+                  肝臓の自然な浄化プロセスを最適化
+                </li>
+                <li>
+                  <strong>肝細胞の保護:</strong>
+                  シリマリンなどの成分が肝細胞をダメージから守る
+                </li>
+                <li>
+                  <strong>再生の促進:</strong> 肝臓の自己修復能力をサポート
+                </li>
+                <li>
+                  <strong>代謝機能の改善:</strong> 脂質代謝と栄養処理を最適化
+                </li>
+                <li>
+                  <strong>エネルギー増加:</strong>
+                  健康な肝臓機能により全身の活力が向上
+                </li>
+              </ul>
+
+              <h5>こんな方におすすめ:</h5>
+              <ul class="recommend-list">
+                <li>お酒を飲む機会が多い方</li>
+                <li>疲れやすい、体がだるいと感じる方</li>
+                <li>脂っこい食事が多い方</li>
+                <li>肝臓の健康を予防的にケアしたい方</li>
+              </ul>
+
+              <div class="product-cta">
+                <a href="liver-health.html" class="btn btn-product"
+                  >詳細を見る</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="section section-dark">
+      <div class="container">
+        <h2 class="section-title">なぜWhitney Health Storeを選ぶのか</h2>
+        <div class="features-grid">
+          <div class="feature-card">
+            <h3>厳選された高品質成分</h3>
+            <p>
+              すべての製品は、最高品質の原材料のみを使用し、厳格な品質管理基準をクリアしています。
+            </p>
+          </div>
+          <div class="feature-card">
+            <h3>科学的根拠に基づく配合</h3>
+            <p>
+              最新の栄養科学研究に基づき、効果が実証された成分を最適なバランスで配合しています。
+            </p>
+          </div>
+          <div class="feature-card">
+            <h3>安全性への徹底したこだわり</h3>
+            <p>
+              全製品は厳しい安全性試験を経て、副作用のリスクを最小限に抑えています。
+            </p>
+          </div>
+          <div class="feature-card">
+            <h3>45歳以上に特化した配合</h3>
+            <p>
+              中高年の方の特有の健康ニーズを理解し、それに応える製品設計を行っています。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">お客様の声</h2>
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="image-placeholder small">
+              <img src="images/man.png" width="100%" />
+            </div>
+            <p class="testimonial-text">
+              「マルチビタミンを飲み始めてから、毎日のエネルギーレベルが明らかに向上しました。以前は午後になると疲れていましたが、今は一日中活動的でいられます。」
+            </p>
+            <p class="testimonial-author">佐藤様 (52歳)</p>
+          </div>
+          <div class="testimonial-card">
+            <div class="image-placeholder small">
+              <img src="images/man.png" width="100%" />
+            </div>
+            <p class="testimonial-text">
+              「関節ケアオイルのおかげで、膝の痛みが大幅に軽減されました。孫と一緒に公園で遊べるようになり、本当に感謝しています。」
+            </p>
+            <p class="testimonial-author">田中様 (58歳)</p>
+          </div>
+          <div class="testimonial-card">
+            <div class="image-placeholder small">
+              <img src="images/man.png" width="100%" />
+            </div>
+            <p class="testimonial-text">
+              「心臓健康サポートを始めてから、健康診断の数値が改善されました。医師からも良い結果だと言われて、とても嬉しいです。」
+            </p>
+            <p class="testimonial-author">鈴木様 (61歳)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section-light">
+      <div class="container">
+        <h2 class="section-title">よくある質問</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3 class="faq-question">サプリメントはいつ飲むのが最適ですか?</h3>
+            <p class="faq-answer">
+              多くのサプリメントは食事と一緒に摂取することで吸収が良くなります。各製品のラベルに記載されている推奨摂取方法に従ってください。
+            </p>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-question">
+              複数のサプリメントを同時に飲んでも大丈夫ですか?
+            </h3>
+            <p class="faq-answer">
+              はい、私たちの製品は併用できるように設計されています。ただし、他の薬を服用している場合は、医師に相談することをお勧めします。
+            </p>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-question">
+              効果を感じるまでどのくらいかかりますか?
+            </h3>
+            <p class="faq-answer">
+              個人差がありますが、多くのお客様は2〜4週間の継続使用で効果を実感されています。最良の結果のためには、少なくとも3ヶ月の継続使用をお勧めします。
+            </p>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-question">副作用はありますか?</h3>
+            <p class="faq-answer">
+              私たちの製品は天然成分を使用しており、推奨量を守れば副作用はほとんどありません。ただし、アレルギーのある方は成分表を確認してください。
+            </p>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-question">返品・返金は可能ですか?</h3>
+            <p class="faq-answer">
+              お客様の満足が私たちの最優先事項です。製品にご満足いただけない場合は、30日間の返金保証をご利用いただけます。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section">
+      <div class="container">
+        <h2>今日から健康的な未来を始めましょう</h2>
+        <p>
+          あなたの体は最高のケアに値します。Whitney Health
+          Storeの高品質サプリメントで、活力に満ちた毎日を取り戻しましょう。
+        </p>
+        <a href="#products" class="btn btn-large">製品を見る</a>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">お問い合わせ</h2>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>ご質問がありますか?</h3>
+            <p>私たちのカスタマーサポートチームが喜んでお手伝いいたします。</p>
+            <div class="contact-details">
+              <p><strong>メール:</strong> support@whitneyhealthstore.com</p>
+              <p><strong>電話:</strong> 0120-XXX-XXX</p>
+              <p><strong>営業時間:</strong> 月〜金 9:00-18:00</p>
+            </div>
+          </div>
+          <div class="contact-form">
+            <form>
+              <div class="form-group">
+                <label for="name">お名前</label>
+                <input type="text" id="name" name="name" required />
+              </div>
+              <div class="form-group">
+                <label for="email">メールアドレス</label>
+                <input type="email" id="email" name="email" required />
+              </div>
+              <div class="form-group">
+                <label for="message">メッセージ</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">送信</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-section">
+            <h3>Whitney Health Store</h3>
+            <p>45歳からの健康をサポートする信頼できるパートナー</p>
+          </div>
+          <div class="footer-section">
+            <h4>製品</h4>
+            <ul>
+              <li><a href="multivitamins.html">マルチビタミン</a></li>
+              <li><a href="joint-care.html">関節ケア</a></li>
+              <li><a href="heart-health.html">心臓健康</a></li>
+              <li><a href="liver-health.html">肝臓健康</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>情報</h4>
+            <ul>
+              <li><a href="#about">私たちについて</a></li>
+              <li><a href="#contact">お問い合わせ</a></li>
+              <li><a href="privacy-policy.html">プライバシーポリシー</a></li>
+              <li><a href="terms.html">利用規約</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>フォローする</h4>
+            <div class="social-links">
+              <a href="#">Facebook</a>
+              <a href="#">Instagram</a>
+              <a href="#">Twitter</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="disclaimer">
+            <p>
+              <strong>免責事項:</strong>
+              これらの記述は医薬品医療機器等法により評価されていません。この製品は、疾病の診断、治療、治癒、予防を目的としたものではありません。サプリメントは、バランスの取れた食事と健康的なライフスタイルの補助として使用されるべきです。
+            </p>
+            <p>
+              特定の健康状態がある場合、妊娠中・授乳中の方、または処方薬を服用している方は、サプリメントを使用する前に医療専門家にご相談ください。
+            </p>
+          </div>
+          <p class="copyright">
+            &copy; 2025 Whitney Health Store. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
